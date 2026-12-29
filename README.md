@@ -25,6 +25,6 @@ Enterprise buyers don't just want isolated demos—they want **trusted data foun
 ---
 
 ### 🎬 Content & Code Flywheel
-- **YouTube:** Visual walkthroughs and live architecture breakdowns → [Watch here](https://youtube.com/@your-channel) (coming soon)
-- **Portal:** Business case studies, strategy notes, and insights → [Read here](https://your-portal-url.com) (coming soon)
+- **YouTube:** Visual walkthroughs and live architecture breakdowns → [Watch here](https://www.youtube.com/@telexhere) (coming soon)
+- **Portal:** Business case studies, strategy notes, and insights → [Read here](https://telex.here) (coming soon)
 - **GitHub:** Reproducible demos, reference architectures, and evaluation harnesses
