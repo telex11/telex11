@@ -1,4 +1,4 @@
-# Hi, I'm TeLeX 👋 — Data & AI Technical Sales
+# Hi, I'm TeLeX 👋 — Data & AI Technical Pracitioner
 
 I help organizations turn **Data & AI architecture** into measurable business outcomes—bridging executive strategy, live technical demos, and production-minded blueprints.
 
