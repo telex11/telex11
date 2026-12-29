@@ -1,10 +1,10 @@
-# Hi, I'm TeLeX 👋 — Data & AI Technical Sales
+# Hi, I'm TeLeX 👋 — Data & AI Practitioner
 
 I help organizations turn **AI & Analytics** into measurable business outcomes—bridging executive strategy, live technical demos, and production-minded reference architectures.
 
 [![Portal](https://img.shields.io/badge/Portal-telex.here-0A66C2?style=for-the-badge)](https://telex.here)
 [![YouTube](https://img.shields.io/badge/YouTube-@telexhere-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@telexhere)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile) -->
 
 ---
 
