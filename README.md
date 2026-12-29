@@ -4,7 +4,7 @@ I help organizations turn **AI & Analytics** into measurable business outcomesâ€
 
 [![Portal](https://img.shields.io/badge/Portal-Visit%20Site-0A66C2?style=for-the-badge)](https://your-portal-url.com)
 [![YouTube](https://img.shields.io/badge/YouTube-Watch%20Demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@your-channel)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/terryhkleung/)
 
 ---
 
